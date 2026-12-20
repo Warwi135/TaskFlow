@@ -1,0 +1,3 @@
+export const MONGO_CONNECTION = 'MONGO_CONNECTION';
+export const PROJECT_MODEL = 'PROJECT_MODEL';
+export const TASK_MODEL = 'TASK_MODEL';
